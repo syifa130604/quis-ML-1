@@ -12,6 +12,3 @@ Preprocessing, training ANN, classification report, confusion matrix, ROC-AUC, c
 1. Gunakan Python 3.11 atau 3.12.
 2. `pip install -r requirements.txt`
 3. Buka `prediksi_hujan_ann.ipynb` di VS Code, lalu klik **Run All**.
-
-## Video penjelasan
-(tempel tautan YouTube di sini)
